@@ -23,13 +23,13 @@ A new shop sells once it has a bot, a server, a plan and a way to pay. In order:
 4. **A way to pay** — the wallet is built in; for card-to-card payments add your card in «فروشگاه › روش‌های پرداخت»
    ([Payment methods](Payment-Methods)).
 5. **The bot's rules and words** — the support contact, required channels, top-ups, renewals, the prices of extra
-   traffic and time, and reminders in
-   «تنظیمات ربات» ([Bot settings](Bot-Settings)); the welcome, the texts and the menu in «ربات»
-   ([Bot texts and keyboards](Bot-Texts-And-Keyboards)).
+   traffic and time, reminders and the removal of ended services in «تنظیمات ربات» ([Bot settings](Bot-Settings));
+   the welcome, the texts and the menu in «ربات» ([Bot texts and keyboards](Bot-Texts-And-Keyboards)).
 6. **The report group** — a Telegram group where sales, receipts, failed deliveries and tickets reach the shop's admins,
    with buttons to act on them ([Report group](Telegram-Group)). The buttons answer the bot's admins alone: start
    the bot from your own Telegram account, then «فروش › کاربران» › your row's menu › «مدیر ربات کردن».
-7. **Then, as the shop grows**: [discounts](Discounts), [loyalty tiers and cashback](Loyalty-Cashback-And-Draws),
+7. **Then, as the shop grows**: [free test accounts](Test-Accounts), [discounts](Discounts),
+   [loyalty tiers and cashback](Loyalty-Cashback-And-Draws),
    [gift codes and the lucky wheel](Gift-Codes-And-Lucky-Wheel), the [referral program](Referrals),
    [agents](Agency) with bots of their own, and a [website](Website) of the shop's own.
 
@@ -64,6 +64,7 @@ live: there is no need to reload.
 | [Customers](Customers) | The customers, a customer's page, bans and the bot's admins, groups, the wallet |
 | [Orders and payments](Orders-And-Payments) | Receipts, approvals, rejections, refunds, reminders, stuck orders |
 | [Services](Services) | Customers' services: read, extended, switched, moved, deleted — and what runs by itself |
+| [Test accounts](Test-Accounts) | Free tests in the bot: each server's terms, the shop's quota, the clean-up |
 | [Support tickets](Support-Tickets) | Answering customers, from the panel and from the report group |
 | [Reviews](Reviews) | Customers' reviews from the website: approved, rejected, deleted |
 | [Discounts](Discounts) | Discount codes, timed sales and a customer's own discount, and how they add up |

@@ -16,6 +16,7 @@
   - [Customers](Customers)
   - [Orders and payments](Orders-And-Payments)
   - [Services](Services)
+  - [Test accounts](Test-Accounts)
   - [Support tickets](Support-Tickets)
   - [Reviews](Reviews)
   - [Discounts](Discounts)
