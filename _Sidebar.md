@@ -17,6 +17,8 @@
   - [Orders and payments](Orders-And-Payments)
   - [Services](Services)
   - [Test accounts](Test-Accounts)
+  - [Services added by their link](Service-Claims)
+  - [Custom services](Custom-Services)
   - [Support tickets](Support-Tickets)
   - [Reviews](Reviews)
   - [Discounts](Discounts)
