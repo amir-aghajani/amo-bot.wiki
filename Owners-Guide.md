@@ -47,7 +47,7 @@ approve it in the panel.
 | Reviews to publish | «نظرات», the «در انتظار بررسی» tab ([Reviews](Reviews)) |
 | One customer | Their page: their name anywhere in the panel leads there ([Customers](Customers)) |
 | One service | «فروش › اشتراک‌ها»: its link, usage, days and traffic added, switched off, moved, deleted ([Services](Services)) |
-| A server down | Its page says why; its services' days can be made good afterwards ([Servers](Servers)) |
+| A server down | Its page says why; its services' days can be made good afterwards, or its services rescued to another server ([Servers](Servers#moving-its-services)) |
 | News for everyone | `/broadcast` in the bot ([Broadcasts](Broadcasts)) |
 
 The menu counts what waits beside its entries — «پشتیبانی», «نظرات», «سفارش‌ها», «پرداخت‌ها» —, and every list follows the shop
@@ -58,7 +58,7 @@ live: there is no need to reload.
 | Page | What it covers |
 |---|---|
 | [The panels](Panels) | Signing in, the shop on screen, the menu, the dashboard, lists, live updates, failures |
-| [Servers](Servers) | The VPN panels the shop sells on: adding one, its inbounds, its health, days and traffic for its services |
+| [Servers](Servers) | The VPN panels the shop sells on: adding one, its inbounds, its health, days and traffic for its services, moving them all to another server |
 | [Plans](Plans) | Plans, the servers they are sold on, and their categories |
 | [Payment methods](Payment-Methods) | The wallet, card-to-card, and the automatic approval of receipts |
 | [Customers](Customers) | The customers, a customer's page, bans and the bot's admins, groups, the wallet |
