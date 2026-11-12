@@ -34,7 +34,9 @@
   - [متن‌ها و کیبوردهای ربات](fa-Bot-Texts-And-Keyboards)
   - [مرجع متن‌های ربات (انگلیسی)](Bot-Texts-Reference)
   - [وب‌سایت](fa-Website)
+  - [مینی‌اپ تلگرام](fa-Mini-App)
   - [تنظیمات پنل](fa-Panel-Settings)
+  - [پیامک](fa-Sms)
 - راهنمای ربات
   - [برای کاربران و ادمین‌ها](fa-Bot-Guide)
 - رابط Store API
@@ -61,6 +63,7 @@
   - [ساختار داخلی: ربات تلگرام](fa-Internals-Telegram-Bot)
   - [ساختار داخلی: API وب‌سایت](fa-Internals-Website-API)
   - [ساختار داخلی: پنل‌ها](fa-Internals-Panels)
+  - [ساختار داخلی: مینی‌اپ](fa-Internals-Mini-App)
   - [درایورها](fa-Drivers)
   - [افزودن قابلیت](fa-Extending)
   - [توسعه](fa-Development)

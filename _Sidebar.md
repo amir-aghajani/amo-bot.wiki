@@ -32,7 +32,9 @@
   - [Bot texts and keyboards](Bot-Texts-And-Keyboards)
   - [Bot texts reference](Bot-Texts-Reference)
   - [Website](Website)
+  - [Mini app](Mini-App)
   - [Panel settings](Panel-Settings)
+  - [SMS](Sms)
 - Bot guide
   - [For customers and admins](Bot-Guide)
 - Store API
@@ -59,6 +61,7 @@
   - [Internals: Telegram bot](Internals-Telegram-Bot)
   - [Internals: website API](Internals-Website-API)
   - [Internals: panels](Internals-Panels)
+  - [Internals: mini app](Internals-Mini-App)
   - [Drivers](Drivers)
   - [Extending](Extending)
   - [Development](Development)
