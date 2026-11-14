@@ -8,6 +8,7 @@
   - [مرجع config.php (انگلیسی)](Config-Reference)
   - [به‌روزرسانی](fa-Upgrading)
   - [پشتیبان‌گیری](fa-Backups)
+  - [انتقال از ربات دیگر](fa-Importing)
   - [دستورهای کنسول](fa-Console-Commands)
 - راهنمای مالک فروشگاه
   - [نمای کلی](fa-Owners-Guide)

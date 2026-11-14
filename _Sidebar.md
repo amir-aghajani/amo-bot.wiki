@@ -6,6 +6,7 @@
   - [config.php reference](Config-Reference)
   - [Upgrading](Upgrading)
   - [Backups](Backups)
+  - [Importing from another bot](Importing)
   - [Console commands](Console-Commands)
 - Owner's guide
   - [Overview](Owners-Guide)
