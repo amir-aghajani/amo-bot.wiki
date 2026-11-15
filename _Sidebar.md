@@ -11,6 +11,7 @@
 - Owner's guide
   - [Overview](Owners-Guide)
   - [The panels](Panels)
+  - [Managing the shop from the bot](Bot-Management)
   - [Servers](Servers)
   - [Plans](Plans)
   - [Payment methods](Payment-Methods)

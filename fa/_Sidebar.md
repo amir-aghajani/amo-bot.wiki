@@ -13,6 +13,7 @@
 - راهنمای مالک فروشگاه
   - [نمای کلی](fa-Owners-Guide)
   - [پنل‌ها](fa-Panels)
+  - [مدیریت فروشگاه از ربات](fa-Bot-Management)
   - [سرورها](fa-Servers)
   - [پلن‌ها](fa-Plans)
   - [روش‌های پرداخت](fa-Payment-Methods)
