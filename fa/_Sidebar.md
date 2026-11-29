@@ -35,6 +35,7 @@
   - [تنظیمات ربات](fa-Bot-Settings)
   - [متن‌ها و کیبوردهای ربات](fa-Bot-Texts-And-Keyboards)
   - [مرجع متن‌های ربات (انگلیسی)](Bot-Texts-Reference)
+  - [آموزش‌ها](fa-Tutorials)
   - [وب‌سایت](fa-Website)
   - [مینی‌اپ تلگرام](fa-Mini-App)
   - [تنظیمات پنل](fa-Panel-Settings)

@@ -73,7 +73,7 @@ The sidebar, top to bottom:
 | «فروشگاه» | «پلن‌ها», «اکانت تست», the main shop's «سرویس دلخواه», «دسته‌بندی‌ها», «روش‌های پرداخت» ([Plans](Plans), [Test accounts](Test-Accounts), [Custom services](Custom-Services), [Payment methods](Payment-Methods)) |
 | «فروش» | «کاربران», «سفارش‌ها» (stuck orders counted), «پرداخت‌ها» (receipts to review counted), «اشتراک‌ها», «زیرمجموعه‌گیری» — and the owner's «نمایندگان» ([Customers](Customers), [Orders and payments](Orders-And-Payments), [Services](Services), [Referrals](Referrals), [Agency](Agency)) |
 | «تخفیف و جوایز» | «کدهای تخفیف», «فروش ویژه», «سطوح وفاداری», «کش‌بک», «کدهای هدیه», «گردونه شانس», «قرعه‌کشی» ([Discounts](Discounts), [Loyalty, cashback and draws](Loyalty-Cashback-And-Draws), [Gift codes and the lucky wheel](Gift-Codes-And-Lucky-Wheel)) |
-| «ربات» | «کیبوردها», «متن‌های ربات», «ارسال همگانی» ([Bot texts and keyboards](Bot-Texts-And-Keyboards), [Broadcasts](Broadcasts)) |
+| «ربات» | «کیبوردها», «متن‌های ربات», «آموزش‌ها», «ارسال همگانی» ([Bot texts and keyboards](Bot-Texts-And-Keyboards), [Tutorials](Tutorials), [Broadcasts](Broadcasts)) |
 | «تنظیمات» (at the foot) | «تنظیمات ربات», «تنظیمات وب‌سایت», «مینی‌اپ تلگرام» and «تنظیمات پنل» ([Bot settings](Bot-Settings), [Website](Website), [Mini app](Mini-App), [Panel settings](Panel-Settings)) |
 
 The counts beside «پشتیبانی», «نظرات», «سفارش‌ها» and «پرداخت‌ها» are read again whenever those lists move, and every minute; a
@@ -111,7 +111,7 @@ with the keyboard in Persian too.
 
 - **What it finds**: every page of the menu, every section, and each setting in the settings' sections — a field, a
   switch, a card — by its label, its hint, where it sits, and the words owners use for it: «بک آپ» finds «پشتیبان‌گیری»,
-  «کرون» «زمان‌بندی کارها», `smtp` «ایمیل». ی and ي, ک and ك, a half-space or a space, Persian or Latin digits are the
+  «کرون» «زمان‌بندی کارها», `smtp` «ایمیل», «مهلت سفارش» or «انقضای فاکتور» «مهلت سفارش پرداخت‌نشده». ی and ي, ک and ك, a half-space or a space, Persian or Latin digits are the
   same to it; a word typed with the keyboard in the other language is found (`;dt` is «کیف»), and so is one with a
   letter wrong. A panel finds only what it has: an agent's never the owner's settings, an agent's shop never the main
   shop's own sections.

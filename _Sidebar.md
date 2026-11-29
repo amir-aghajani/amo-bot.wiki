@@ -33,6 +33,7 @@
   - [Bot settings](Bot-Settings)
   - [Bot texts and keyboards](Bot-Texts-And-Keyboards)
   - [Bot texts reference](Bot-Texts-Reference)
+  - [Tutorials](Tutorials)
   - [Website](Website)
   - [Mini app](Mini-App)
   - [Panel settings](Panel-Settings)
