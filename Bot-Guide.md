@@ -150,7 +150,8 @@ An online gateway ([CubePay](Payment-Methods#cubepay), [Zarinpal](Payment-Method
 [AtlasPay](Payment-Methods#atlaspay), [AbanGateway](Payment-Methods#abangateway), [Plisio](Payment-Methods#plisio),
 [AqayePardakht](Payment-Methods#aqayepardakht), [Variza](Payment-Methods#variza),
 [Bluepal](Payment-Methods#bluepal), [Rialit](Payment-Methods#rialit),
-[Rikhtam's crypto](Payment-Methods#rikhtams-crypto-payments)) shows its page in place of the checkout:
+[Rikhtam's crypto](Payment-Methods#rikhtams-crypto-payments), [NOWPayments](Payment-Methods#nowpayments)) shows its
+page in place of the checkout:
 
 - **«💳 پرداخت آنلاین سفارش #…»** — the exact sum the page asks (a gateway may add a few Toman to the order's, to tell
   transfers apart; the fee you pass on to customers is said apart: «(شامل … کارمزد درگاه)»), until when the page takes
@@ -164,8 +165,9 @@ An online gateway ([CubePay](Payment-Methods#cubepay), [Zarinpal](Payment-Method
 
 **No receipt is sent, and none is taken.** The order is delivered once the gateway says it was paid — when it calls the
 shop back, when the customer taps «🔄 بررسی پرداخت», or when the shop asks it, every few minutes by default; Variza's word comes by
-the webhook it signs. The customer gets the delivery as any approved payment's notice. Zarinpal, AbanGateway, Plisio,
-AqayePardakht, Variza and Bluepal — and Rikhtam's crypto payments, on a shop at an `https://` address — send the
+the webhook it signs, and NOWPayments' notice, which it signs, tells the shop which payment to ask it about. The
+customer gets the delivery as any approved payment's notice. Zarinpal, AbanGateway, Plisio, AqayePardakht, Variza,
+Bluepal and NOWPayments — and Rikhtam's crypto payments, on a shop at an `https://` address — send the
 customer's browser back to a page of the shop's saying what came of it, with «بازگشت به ربات»; from Rialit's page the
 customer comes back to the bot themselves.
 
