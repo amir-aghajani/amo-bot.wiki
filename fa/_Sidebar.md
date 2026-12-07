@@ -15,6 +15,7 @@
   - [پنل‌ها](fa-Panels)
   - [مدیریت فروشگاه از ربات](fa-Bot-Management)
   - [سرورها](fa-Servers)
+  - [پنل سفارشی](fa-Custom-Panel)
   - [پلن‌ها](fa-Plans)
   - [روش‌های پرداخت](fa-Payment-Methods)
   - [کاربران](fa-Customers)
