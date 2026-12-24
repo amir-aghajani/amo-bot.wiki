@@ -295,5 +295,6 @@ hook stands on, and `until()`; `src/test/rows` makes a whole API row, and time i
 
 Every push to `main` and every pull request to it runs on GitHub Actions (`.github/workflows/ci.yml`): `composer check`
 and the documentation's check on PHP 8.3, 8.4 and 8.5 — every version a shop may run, each held to the whole suite —,
-and the panels' `pnpm check` and a production build. A run of `main` that passed starts the release workflow, which
-releases that commit when it is a version's ([Releasing](Releasing#publishing-it)).
+and the panels' `pnpm check` and a production build. The run of a push to `main` that passed them all goes on, in that
+same run, to release the commit when it is a version's ([Releasing](Releasing#publishing-it)); a pull request's run
+ends with the checks.

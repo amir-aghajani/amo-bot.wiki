@@ -29,8 +29,8 @@ one thing an updater before 0.7.1 reads: such a shop refuses a PHP older than it
 ## The signing key
 
 Releases are signed with an Ed25519 key. Its public half is `resources/release-key.pub`, which every release carries and
-every shop checks the next release with; its secret half is the release workflow's secret `RELEASE_SIGNING_KEY`, and
-yours, offline. Make the pair once:
+every shop checks the next release with; its secret half is the repository's secret `RELEASE_SIGNING_KEY`, which the
+release signs with, and yours, offline. Make the pair once:
 
 ```bash
 php -d extension=sodium scripts/release-key.php ~/amobot-release.key
@@ -74,14 +74,14 @@ that writes zips (Windows 10+, macOS) or `zip` (Linux), and, to sign, PHP's sodi
 
 ## Publishing it
 
-A release makes itself, once its commit is on `main` and CI has passed on it: nobody pushes a tag.
+A release makes itself, once its commit is pushed to `main` and the checks have passed on it: nobody pushes a tag, and
+nothing but a push to `main` ever releases — no pull request, no other branch.
 
 1. In [Releases](Releases) (`docs/Releases.md`, the source of the release notes), rename the `## Unreleased` heading
    to the version's (`## Version 1.2.3`) and start a new, empty `## Unreleased` above it. Then bring its Persian
    translation, `docs/fa/Releases.md`, up to date: translate what the version's section gained since the Persian page
    was last updated, rename its `## در دست ساخت` heading to `## نسخه 1.2.3`, and start a new, empty `## در دست ساخت`
-   above it. The release workflow reads the English page only; `VersionTest` holds every translation to the same
-   sections.
+   above it. The release reads the English page only; `VersionTest` holds every translation to the same sections.
 2. Set the version in its two places, `Application::VERSION` and `info.version` of `resources/api/openapi.yaml`
    (`VersionTest` holds them together), and name the version's database upgrade after it, if it has one
    ([the version](#the-version)). Then make what is generated from them again: `php scripts/docs.php` and
@@ -89,31 +89,33 @@ A release makes itself, once its commit is on `main` and CI has passed on it: no
 3. Run what CI will ([Development](Development#the-checks)): `composer check`,
    `php scripts/docs.php --check --require-translations` and `pnpm check`. Commit, and push `main`.
 
-That commit is the release. `.github/workflows/release.yml` starts whenever CI has passed on a commit of `main`, on
-every PHP version, and releases that commit when two things hold: `docs/Releases.md` has the section of its
-`Application::VERSION` (`## Version 1.2.3`), and no tag `v1.2.3` is there yet. Then it:
+That commit is the release. One workflow does it all (`.github/workflows/ci.yml`): its run of that push first checks
+the commit, on every PHP version, and then — in the same run, and for a push to `main` alone — releases it when two
+things hold: `docs/Releases.md` has the section of its `Application::VERSION` (`## Version 1.2.3`), and no tag `v1.2.3`
+is there yet. Then it:
 
 1. takes the version's notes from `docs/Releases.md` and checks that the signing secret is set — no unsigned release is
    ever published;
-2. runs `composer check` (on PHP 8.3) and `pnpm check` again;
-3. builds the panels and the mini app (`pnpm build`), in a step the signing key is no part of;
-4. builds and signs the release with `scripts/release.php --no-build`, the key the shops trust now taken from the last
+2. builds the panels and the mini app (`pnpm build`), in a step the signing key is no part of;
+3. builds and signs the release with `scripts/release.php --no-build`, the key the shops trust now taken from the last
    release's tag;
-5. publishes the GitHub release `v1.2.3`: the zip, `release.json` and `release.json.sig`, GitHub making the tag with
-   it, on the commit CI passed. Its notes are the version's section of [Releases](Releases), its relative links
-   turned into links to the pages as the tag has them (`https://github.com/<owner>/<repo>/blob/v1.2.3/docs/…`), since
-   relative ones would lead nowhere there.
+4. publishes the GitHub release `v1.2.3`: the zip, `release.json` and `release.json.sig`, GitHub making the tag with
+   it, on the commit the checks passed on. Its notes are the version's section of [Releases](Releases), its relative
+   links turned into links to the pages as the tag has them (`https://github.com/<owner>/<repo>/blob/v1.2.3/docs/…`),
+   since relative ones would lead nowhere there.
 
 A commit whose notes are still under `## Unreleased`, or whose version is out already, releases nothing: the run says
-which in a notice (Actions › Release) and ends. So what is pushed to `main` while a version is being made is only
-checked; the heading is the switch. A tag pushed by hand starts nothing, and its version then counts as out.
+which in a notice (Actions › CI › the run) and ends, its last job skipped. So what is pushed to `main` while a version
+is being made is only checked; the heading is the switch. A tag pushed by hand starts nothing, and its version then
+counts as out. A pull request's run, and a fork's, stop after the checks.
 
-Publishing is the workflow's last step, and the one that makes the tag: a run that failed before it left neither a
-release nor a tag. When what failed was outside the code (GitHub itself, a download), run it again from where it
-stopped (Actions › Release › the run › *Re-run failed jobs*). Otherwise fix `main`: the release starts again by itself
-once CI passes on the new commit. Once it is out, look at the release's page — the three files, the notes and their
-links — and at a shop's «تنظیمات پنل › به‌روزرسانی» › «بررسی دوباره»; the other shops see it at their next check, once
-a day by default. A release that is out is never replaced: what is wrong with it is mended by the next version.
+Publishing is the run's last step, and the one that makes the tag: a run that failed before it left neither a release
+nor a tag. When what failed was outside the code (GitHub itself, a download), run it again from where it stopped
+(Actions › CI › the run › *Re-run failed jobs*). Otherwise fix `main`: the run of the new commit releases it. GitHub
+lets a run make the tag on a commit that changes a workflow's file only while that commit is the tip of `main`: pushed
+over meanwhile, such a release is refused, and the run of the newer commit makes it. Once it is out, look at the
+release's page — the three files, the notes and their links — and at a shop's «تنظیمات پنل › به‌روزرسانی» › «بررسی
+دوباره»; the other shops see it at their next check, once a day by default. A release that is out is never replaced:
+what is wrong with it is mended by the next version.
 
-Every push to `main` and every pull request runs the checks on PHP 8.3–8.5 and builds the panels
-(`.github/workflows/ci.yml`, [Testing](Testing#ci)).
+Every pull request to `main` runs the same checks on PHP 8.3–8.5 and builds the panels ([Testing](Testing#ci)).

@@ -11,6 +11,8 @@ While a version is being made its changes collect under **Unreleased**; releasin
 
 ## Unreleased
 
+## Version 0.13.0
+
 What to know before you press «به‌روزرسانی»; each is told in full below. An update screen of 0.12.1 shows only the start
 of these notes: the rest is on the release's page on GitHub.
 
